@@ -1,0 +1,10 @@
+{
+  "name": "pythonista",
+  "version": "1.0.0",
+  "description": "Python best practices for professional development: patterns, testing, typing, debugging, and code review",
+  "author": {
+    "name": "Aviad"
+  },
+  "license": "MIT",
+  "keywords": ["python", "testing", "typing", "pydantic", "patterns", "code-review", "best-practices"]
+}
