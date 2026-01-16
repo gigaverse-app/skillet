@@ -1,0 +1,13 @@
+{
+  "name": "metaskill",
+  "version": "1.0.0",
+  "description": "Meta-tooling for writing better Claude Code skills with optimal triggering and naming conventions",
+  "author": {
+    "name": "Aviad Rozenhek",
+    "email": "aviadr1@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": ["skills", "plugins", "meta-tooling", "authoring", "best-practices"],
+  "repository": "https://github.com/aviadr1/skillet",
+  "homepage": "https://github.com/aviadr1/skillet#readme"
+}
