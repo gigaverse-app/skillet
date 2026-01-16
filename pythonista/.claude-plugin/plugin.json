@@ -1,0 +1,8 @@
+{
+  "$schema": "https://raw.githubusercontent.com/anthropics/claude-code/main/plugin-schema.json",
+  "name": "pythonista",
+  "version": "1.0.0",
+  "description": "Python development best practices: testing, typing, async patterns, code review, debugging, pattern discovery, and NiceGUI development",
+  "author": "Aviad",
+  "keywords": ["python", "testing", "pytest", "typing", "pyright", "pydantic", "async", "asyncio", "code-review", "debugging", "nicegui"]
+}
